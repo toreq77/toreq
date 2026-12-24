@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>toreq client — private cheat for The Isle Evrima</title>
+<meta name="description" content="toreq client — a private cheat for The Isle Evrima. ESP, Bright Nights, Auto Follow, Skin Changer and HWID key activation in a single file. Purchase via Discord — BLIK or PayPal.">
+<meta name="theme-color" content="#0C0D12">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFCklEQVR42u3dQW4TMRiG4c8Wl6gqsesRIvUI3fS0bDgCUo7ADqniGGXFlpJ0xp7x/zxrFiXUb357nJAAAAAAAAAAAKtoK/6l3l5e3/3TsofH79+aAFjssEQUmkUPdWPQLHqoG4Nm0UPdGDQLH+qGoFn4UDcE3eKHur/vbdUX4vLj6reMTV2fL8tNA22FxW+xc/YozIpAO+vCt+hZMQajQ9DOtPgteirEYGQE2hkWv4VPtRCMikA78uK38KkcghERaBY+1A1Bt/hhnHt+v/e8M9COsvgtfEwD4yeBftYqQsVp4BQBuOXd3+JHBOZtBdqsxW/hw31bgi23At3ih3NNA1tOAt3ih7oR6A77oO7hYPdZfkjZ7xToRn+ouxXoRn+ouxXoe7/7W/ywbwQ+MwV0+36oex7Qjf5QdyvQjf5QdyvQvbRQV/fuD3WnABMAmAAc/EHFA8Hu0R+k7CPB7t0f6k4BzgDAGYDxHypuA7rxH+puA2wBoLAvxv9M+673vaYmPwN/1+1HXyDajf9QdxtgCwDxFAAQAEAA4gAQUuA+QHcACCl7EGgLALYAgAAAAgDEVWBy87XWLHxlNzsdTu31MzjMNgEAAgAIACAAgACAAHgJQAAAAQAEABAAIK4Ck2WvI/t5TQCAAAACAAgAIACAAAACAAgAIACAAABxFTj++6Ub/fz9y4t7o6eHr14EEwAgAIAAAAIACAAgAIAAAAIACAAgAEASV4Hjeq/XN6l7xdgEALYAgAAAAgAIACAAgAAAAgAIACAAQFwFjuunYAIABAAQAEAAAAEABAAQAEAAAAEABACIq8BxvRdMAIAAAAIACAAgAIAAAAIACAAgAIAAAHEVmPGeHr5m9rXsW34GEwAgAIAAAAIACAAgAIAAAAIACAAgAEBcBYbkGN+67IqxCQAQAEAAAAEABAAEwEsAAgAIACAAgAAAcRUYEt+yawIABAAQAEAAAAEABAAQAEAAAAEABACIq8DEN/3G1WUTACAAgAAAAgAIACAAgAAAAgAIACAAQFwFJr6ZGBMAIACAAAACAAgAIACAAAACAAIACAAQV4HjSmlO/m24rvdiAgAEABAAQAAAAQAEAAQAEABAAAABAOIqMMT1XhMAIACAAAACAAgAIACAAAACAAgAIABAXAWObxB2vZelJoDr88WrCJN8dv19GIDH79+alxnO6aP16wwAbAEAAQAEIA4CIasfAP53ABwEQpY7ALQFAFuA44wjwNj11rccJ4DzjP+Jq8Bxzdn1XlsA2wAoN/7fHADbAFhn/N/lKYApAM7x7u8xIDgD2H68MAXAnHf/W7fpJgAwAZgCoNq7/+4TgAjAsddRH/GoAchhHv1tNgHYCsA5R/+MvAp8fb7k8uMaV2vhWFvoPmr0MAnA9ov/s1vxPnP/Acxdd321kQaM/hMCYCsA5xn9d5kARADOs/iTZJe9+9vL6/v//tkqTwdgizfErc/b+uzDCdMAFv+8w/Ze7dADKh72Dd0C3LMVsCXAwh//qL0f7TmlaQCLf9w9m2EXeEwDWPjHu2A39AbfPREQAiru80fdrh1+hffeCAgBVQ74Rl6tn3KH/zMREANWPtUf/bmaqR/i2SIEYsAKj/JmfaBu+qf4toqAKHDW5/YzP017mI/x7hUCyMIf580q/zGI7xTA4i88AZgGsPAFQAiw8AVADLDoBUAMsOgFQAyw6AVAFLDYAQAAAAAAAP7tD8UFzCSbnrZhAAAAAElFTkSuQmCC">
+<meta property="og:title" content="toreq client — The Isle Evrima">
+<meta property="og:description" content="ESP, Bright Nights, Auto Follow, Skin Changer and much more. One file, HWID key, BLIK / PayPal.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0C0D12;
+    --bg-2:#0F1016;
+    --panel:#16171E;
+    --panel-2:#1B1C25;
+    --panel-hot:#1C151A;
+    --line:#252733;
+    --line-hot:#5C2832;
+    --accent:#E5484D;
+    --accent-2:#FF7E88;
+    --accent-deep:#B3272F;
+    --text:#F5F7FA;
+    --text-2:#ECEDF2;
+    --muted:#8E919E;
+    --muted-2:#6C7080;
+    --ok:#3DD68C;
+    --warn:#F2B84B;
+    --radius:16px;
+    --radius-sm:10px;
+    --shadow:0 24px 70px rgba(0,0,0,.55);
+    --font:"Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:rgba(229,72,77,.35);color:#fff}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  button{font-family:inherit}
+
+  /* ---------- background ---------- */
+  .bg{position:fixed;inset:0;z-index:-2;background:
+      radial-gradient(900px 520px at 82% -8%, rgba(229,72,77,.20), transparent 62%),
+      radial-gradient(760px 480px at 4% 12%, rgba(120,42,60,.16), transparent 62%),
+      radial-gradient(1000px 600px at 50% 110%, rgba(229,72,77,.08), transparent 65%),
+      var(--bg);}
+  .bg::after{content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+                     linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+    background-size:56px 56px;
+    mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 78%);
+    -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 78%);}
+
+  .wrap{width:min(1160px, calc(100% - 40px));margin:0 auto}
+  .section{padding:84px 0;position:relative}
+  .section-head{margin-bottom:36px;max-width:680px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);margin-bottom:12px}
+  .eyebrow::before{content:"";width:18px;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:2px}
+  h2{font-size:clamp(1.7rem, 3.2vw, 2.4rem);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+  .section-head p{margin:0;color:var(--muted);font-size:1.02rem}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:13px 22px;border-radius:12px;font-weight:700;font-size:.95rem;letter-spacing:.01em;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;white-space:nowrap}
+  .btn svg{width:18px;height:18px}
+  .btn-primary{background:linear-gradient(135deg, var(--accent) 0%, #C93A42 55%, #9F2530 100%);
+    color:#fff;box-shadow:0 12px 34px rgba(229,72,77,.32), inset 0 1px 0 rgba(255,255,255,.18)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(229,72,77,.42), inset 0 1px 0 rgba(255,255,255,.2)}
+  .btn-ghost{background:rgba(255,255,255,.03);border-color:var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:#3A3D4D;background:rgba(255,255,255,.06);transform:translateY(-2px)}
+  .btn-sm{padding:9px 16px;font-size:.86rem;border-radius:10px}
+  .btn-block{width:100%}
+
+  /* ---------- nav ---------- */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(12,13,18,.78);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(37,39,51,.75)}
+  .nav-inner{display:flex;align-items:center;gap:22px;height:68px}
+  .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+  .brand-mark{width:42px;height:42px;border-radius:12px;display:block;overflow:hidden;flex:0 0 42px;
+    background:#0C0D12;box-shadow:0 8px 22px rgba(229,72,77,.26), 0 0 0 1px rgba(0,0,0,.45)}
+  .brand-mark img{width:100%;height:100%;object-fit:cover;display:block}
+  .brand:hover .brand-mark{box-shadow:0 10px 28px rgba(229,72,77,.42), 0 0 0 1px rgba(0,0,0,.45)}
+  .brand-name{font-size:1.2rem;font-weight:800;letter-spacing:-.02em;line-height:1;display:flex;align-items:baseline;gap:6px}
+  .brand-name span{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2)}
+  .nav-links{display:flex;align-items:center;gap:26px;margin-left:auto}
+  .nav-links a{font-size:.9rem;color:var(--muted);font-weight:600;transition:color .15s ease;position:relative}
+  .nav-links a:hover{color:var(--text)}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+    background:rgba(255,255,255,.03);color:var(--text);align-items:center;justify-content:center;cursor:pointer;margin-left:auto}
+  .burger svg{width:20px;height:20px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:78px 0 64px}
+  .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:52px;align-items:center}
+  .pill{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:999px;
+    background:rgba(229,72,77,.10);border:1px solid rgba(229,72,77,.28);color:#FFC2C7;
+    font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 0 rgba(255,126,136,.6);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,126,136,.55)}70%{box-shadow:0 0 0 9px rgba(255,126,136,0)}100%{box-shadow:0 0 0 0 rgba(255,126,136,0)}}
+  h1{font-size:clamp(2.35rem, 5.1vw, 4.05rem);line-height:1.04;letter-spacing:-.035em;margin:0 0 20px;font-weight:800}
+  h1 .grad{background:linear-gradient(100deg,#FF9AA2 0%, #FF6B74 45%, #E5484D 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.08rem;color:#B7BAC7;max-width:560px;margin:0 0 30px}
+  .lead strong{color:var(--text);font-weight:700}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:8px;
+    border:1px solid var(--line);background:rgba(22,23,30,.7);color:var(--muted);font-size:.8rem;font-weight:600}
+  .chip svg{width:13px;height:13px;color:var(--accent-2)}
+
+  /* loader mock */
+  .loader-shell{position:relative}
+  .loader-shell::before{content:"";position:absolute;inset:-22px;border-radius:34px;
+    background:radial-gradient(60% 60% at 60% 30%, rgba(229,72,77,.26), transparent 70%);filter:blur(28px);z-index:0}
+  .loader{position:relative;z-index:1;border-radius:20px;overflow:hidden;border:1px solid #2A2C3A;
+    background:linear-gradient(180deg, #14151C 0%, #0E0F15 100%);box-shadow:var(--shadow);}
+  .loader-top{display:flex;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px solid #20222D;background:#111218}
+  .win-dots{display:flex;gap:6px}
+  .win-dots i{width:9px;height:9px;border-radius:50%;display:block}
+  .win-dots i:nth-child(1){background:#FF5F57}.win-dots i:nth-child(2){background:#FEBC2E}.win-dots i:nth-child(3){background:#28C840}
+  .loader-title{font-size:.8rem;color:var(--muted);font-weight:600;letter-spacing:.02em}
+  .loader-body{padding:20px}
+  .loader-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid #1E2029;margin-bottom:16px}
+  .loader-brand{display:flex;align-items:baseline;gap:7px;font-weight:800;font-size:1.25rem;letter-spacing:-.02em}
+  .loader-brand em{font-style:normal;color:var(--accent-2);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .status-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:7px;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+    background:rgba(61,214,140,.10);border:1px solid rgba(61,214,140,.28);color:#7EE7B4}
+  .status-pill i{width:6px;height:6px;border-radius:50%;background:var(--ok);display:block}
+  .field-label{font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin:0 0 6px}
+  .field{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0A0B10;border:1px solid #222430;border-radius:10px;padding:10px 12px;margin-bottom:14px}
+  .field code{font-family:Consolas,"Cascadia Mono",monospace;font-size:.82rem;color:#DADDE8;letter-spacing:.06em}
+  .field .mini{font-size:.64rem;font-weight:800;letter-spacing:.1em;color:var(--accent-2);text-transform:uppercase}
+  .plan-line{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:var(--muted);margin:0 0 14px}
+  .plan-line b{color:var(--text-2);font-weight:700}
+  .win-line{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:10px;background:rgba(61,214,140,.06);border:1px solid rgba(61,214,140,.18);margin-bottom:16px;font-size:.74rem;font-weight:700;letter-spacing:.08em;color:#8BE7BC}
+  .win-line span{display:inline-flex;align-items:center;gap:7px}
+  .win-line i{width:6px;height:6px;border-radius:50%;background:var(--ok);display:block}
+  .inject{display:flex;align-items:center;justify-content:center;gap:9px;height:46px;border-radius:11px;
+    background:linear-gradient(135deg,#F0555B,#D63A43 55%,#A32631);color:#fff;font-weight:800;font-size:.9rem;letter-spacing:.02em;
+    box-shadow:0 12px 28px rgba(229,72,77,.28), inset 0 1px 0 rgba(255,255,255,.2)}
+  .inject svg{width:16px;height:16px}
+  .loader-foot{font-size:.7rem;color:var(--muted-2);text-align:center;margin-top:12px}
+
+  /* ---------- stats strip ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+  .stat{background:rgba(22,23,30,.68);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
+  .stat b{display:block;font-size:1.35rem;letter-spacing:-.02em;line-height:1.1;margin-bottom:4px}
+  .stat span{font-size:.8rem;color:var(--muted);font-weight:600}
+
+  /* ---------- features ---------- */
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .feat-grid .card:last-child:nth-child(3n+1){grid-column:2}
+  .card{position:relative;background:linear-gradient(180deg, rgba(27,28,37,.85), rgba(20,21,29,.9));
+    border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 22px;
+    transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    background:radial-gradient(340px 160px at 20% 0%, rgba(229,72,77,.12), transparent 70%);opacity:0;transition:opacity .2s ease}
+  .card:hover{transform:translateY(-3px);border-color:var(--line-hot);box-shadow:0 18px 44px rgba(0,0,0,.35)}
+  .card:hover::before{opacity:1}
+  .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;
+    background:linear-gradient(145deg, rgba(229,72,77,.20), rgba(229,72,77,.06));border:1px solid rgba(229,72,77,.30);color:var(--accent-2)}
+  .ico svg{width:21px;height:21px}
+  .card h3{font-size:1.02rem;margin:0 0 7px;letter-spacing:-.01em;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55}
+  .card .tag{display:inline-block;margin-top:14px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+
+  /* ---------- pricing ---------- */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+  .plan{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg, rgba(27,28,37,.85), rgba(19,20,27,.92));
+    border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px 22px;transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
+  .plan:hover{transform:translateY(-3px);border-color:#383B4C}
+  .plan.featured{border-color:rgba(229,72,77,.55);
+    background:linear-gradient(180deg, rgba(40,22,27,.92), rgba(20,16,22,.95));
+    box-shadow:0 24px 60px rgba(229,72,77,.16), inset 0 1px 0 rgba(255,255,255,.04)}
+  .plan.featured:hover{box-shadow:0 28px 70px rgba(229,72,77,.24)}
+  .plan-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;
+    padding:4px 11px;border-radius:999px;background:linear-gradient(135deg,#F0555B,#B92A34);color:#fff;
+    font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 8px 18px rgba(229,72,77,.35)}
+  .plan-name{font-size:1.08rem;font-weight:800;letter-spacing:-.01em;margin:0 0 2px}
+  .plan-sub{font-size:.8rem;color:var(--muted);margin:0 0 16px}
+  .plan-price{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:1.85rem;font-weight:800;letter-spacing:-.03em;line-height:1;margin:0 0 6px}
+  .plan-usd{font-size:.82rem;font-weight:700;color:var(--accent-2);background:rgba(229,72,77,.10);
+    border:1px solid rgba(229,72,77,.26);padding:4px 9px;border-radius:999px;letter-spacing:0;white-space:nowrap}
+  .plan-note{font-size:.72rem;color:var(--muted-2);margin:0 0 18px}
+  .plan ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
+  .plan li{display:flex;gap:9px;align-items:flex-start;font-size:.86rem;color:#C9CCD8}
+  .plan li svg{width:15px;height:15px;flex:0 0 15px;margin-top:3px;color:var(--accent-2)}
+  .plan .btn{margin-top:auto}
+  .pricing-note{margin-top:18px;font-size:.82rem;color:var(--muted-2);text-align:center}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{background:rgba(22,23,30,.7);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;position:relative}
+  .step-num{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+    background:rgba(229,72,77,.12);border:1px solid rgba(229,72,77,.30);color:var(--accent-2);margin-bottom:14px}
+  .step h3{margin:0 0 6px;font-size:.98rem;font-weight:700}
+  .step p{margin:0;font-size:.86rem;color:var(--muted)}
+  .step code{font-family:Consolas,monospace;font-size:.82em;color:#FFB3B9;background:rgba(229,72,77,.10);padding:1px 5px;border-radius:5px}
+
+  /* ---------- requirements / windows ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .panel{background:rgba(22,23,30,.72);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .panel h3{font-size:1.05rem;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+  .panel h3 svg{width:19px;height:19px;color:var(--accent-2)}
+  .checklist{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+  .checklist li{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:#C9CCD8}
+  .checklist li svg{width:16px;height:16px;flex:0 0 16px;margin-top:3px;color:var(--ok)}
+  .checklist li.warn svg{color:var(--warn)}
+  .panel p.small{font-size:.84rem;color:var(--muted);margin:14px 0 0}
+  .callout{margin-top:16px;padding:14px 16px;border-radius:12px;border:1px solid rgba(242,184,75,.25);
+    background:rgba(242,184,75,.06);color:#E8D4A6;font-size:.85rem;line-height:1.55}
+  .callout b{color:#FFE3AE}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:10px;max-width:860px}
+  details{background:rgba(22,23,30,.7);border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:border-color .2s ease, background .2s ease}
+  details[open]{border-color:#343747;background:rgba(24,25,33,.92)}
+  summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:17px 0;font-weight:700;font-size:.96rem;color:var(--text-2)}
+  summary::-webkit-details-marker{display:none}
+  summary .plus{width:24px;height:24px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;flex:0 0 24px;color:var(--accent-2);transition:transform .2s ease}
+  details[open] summary .plus{transform:rotate(45deg)}
+  details .ans{padding:0 0 17px;color:var(--muted);font-size:.9rem;line-height:1.65;max-width:760px}
+  details .ans code{font-family:Consolas,monospace;font-size:.85em;color:#FFB3B9}
+
+  /* ---------- cta ---------- */
+  .cta-panel{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(229,72,77,.35);
+    background:
+      radial-gradient(600px 280px at 85% 0%, rgba(255,126,136,.22), transparent 65%),
+      radial-gradient(500px 260px at 5% 100%, rgba(229,72,77,.16), transparent 65%),
+      linear-gradient(140deg, #1D1318 0%, #12131A 55%, #0F1016 100%);
+    padding:52px 44px;display:flex;align-items:center;justify-content:space-between;gap:34px;flex-wrap:wrap;box-shadow:var(--shadow)}
+  .cta-panel h2{margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem)}
+  .cta-panel p{margin:0;color:#B9BCC9;max-width:560px;font-size:.98rem}
+  .cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid rgba(37,39,51,.75);padding:34px 0 42px;margin-top:20px}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.85rem}
+  .foot-brand .brand-mark{width:34px;height:34px;border-radius:10px;flex:0 0 34px;box-shadow:0 6px 16px rgba(229,72,77,.22)}
+  .foot-links{display:flex;gap:22px;font-size:.85rem;color:var(--muted)}
+  .foot-links a:hover{color:var(--text)}
+  .foot-legal{margin-top:20px;font-size:.76rem;color:var(--muted-2);line-height:1.65;max-width:860px}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease}
+  .reveal.visible{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    .pill .dot{animation:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 1020px){
+    .hero-grid{grid-template-columns:1fr;gap:42px}
+    .hero{padding-top:56px}
+    .lead{max-width:640px}
+    .loader-shell{max-width:560px}
+    .feat-grid{grid-template-columns:repeat(2,1fr)}
+    .feat-grid .card:last-child:nth-child(3n+1){grid-column:auto}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width: 760px){
+    .nav-links{position:fixed;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+      background:rgba(12,13,18,.97);border-bottom:1px solid var(--line);padding:8px 20px 16px;display:none}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:13px 4px;border-bottom:1px solid rgba(37,39,51,.6);font-size:.95rem}
+    .nav-links a:last-child{border-bottom:none}
+    .burger{display:inline-flex}
+    .nav-cta .btn{display:none}
+    .nav-cta{margin-left:0}
+    .section{padding:62px 0}
+    .feat-grid{grid-template-columns:1fr}
+    .plans{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .cta-panel{padding:36px 26px}
+    h1{letter-spacing:-.025em}
+    .hero-cta .btn{flex:1 1 auto}
+  }
+  @media (max-width: 480px){
+    .wrap{width:min(100% - 28px, 1160px)}
+    .stats{grid-template-columns:1fr 1fr}
+    .loader-body{padding:16px}
+    .field code{font-size:.74rem}
+  }
+</style>
+</head>
+<body id="top">
+<div class="bg" aria-hidden="true"></div>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.36-4.1-1L3 21l1.55-4.7A8.5 8.5 0 1 1 21 12Z"/>
+    <path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>
+  </symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M3.5 9h17M9 3.5v17"/>
+  </symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/>
+  </symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 12h4l2.5-7 5 14L17 12h4"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a7 7 0 1 0 10.7 10.7Z"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7M12 14.6v2.2"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3 4.5 6v5.4c0 4.5 3.1 7.7 7.5 9.6 4.4-1.9 7.5-5.1 7.5-9.6V6L12 3Z"/><path d="m9 12 2.2 2.2L15.2 10"/>
+  </symbol>
+  <symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="7"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4"/>
+  </symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2.4-.9 2.4-2.1 0-1.2-.9-1.9-.9-2.9 0-.9.7-1.5 1.8-1.5h1.9a3.3 3.3 0 0 0 3.3-3.3c0-4-3.7-7.2-8.5-7.2Z"/>
+    <circle cx="8" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="11.5" cy="7.6" r=".9" fill="currentColor" stroke="none"/><circle cx="15.4" cy="9" r=".9" fill="currentColor" stroke="none"/><circle cx="8.2" cy="14" r=".9" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4h11l3 3v13H5V4Z"/><path d="M8.5 4v5h7V4M8 20v-6h8v6"/>
+  </symbol>
+  <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/>
+  </symbol>
+  <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m5 12.5 4.2 4.2L19 7"/>
+  </symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 2.5 5 13.5h6l-1 8 8-11h-6l1-8Z"/>
+  </symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M4 5.5 11 4.5v7H4v-6ZM13 4.2 20 3v8.5h-7V4.2ZM4 12.5h7v7L4 18.5v-6ZM13 12.5h7V21l-7-1.2v-7.3Z"/>
+  </symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M4 7h16M4 12h16M4 17h16"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14M13 6l6 6-6 6"/>
+  </symbol>
+</svg>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="toreq client — home">
+      <span class="brand-mark"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFCklEQVR42u3dQW4TMRiG4c8Wl6gqsesRIvUI3fS0bDgCUo7ADqniGGXFlpJ0xp7x/zxrFiXUb357nJAAAAAAAAAAAKtoK/6l3l5e3/3TsofH79+aAFjssEQUmkUPdWPQLHqoG4Nm0UPdGDQLH+qGoFn4UDcE3eKHur/vbdUX4vLj6reMTV2fL8tNA22FxW+xc/YozIpAO+vCt+hZMQajQ9DOtPgteirEYGQE2hkWv4VPtRCMikA78uK38KkcghERaBY+1A1Bt/hhnHt+v/e8M9COsvgtfEwD4yeBftYqQsVp4BQBuOXd3+JHBOZtBdqsxW/hw31bgi23At3ih3NNA1tOAt3ih7oR6A77oO7hYPdZfkjZ7xToRn+ouxXoRn+ouxXoe7/7W/ywbwQ+MwV0+36oex7Qjf5QdyvQjf5QdyvQvbRQV/fuD3WnABMAmAAc/EHFA8Hu0R+k7CPB7t0f6k4BzgDAGYDxHypuA7rxH+puA2wBoLAvxv9M+673vaYmPwN/1+1HXyDajf9QdxtgCwDxFAAQAEAA4gAQUuA+QHcACCl7EGgLALYAgAAAAgDEVWBy87XWLHxlNzsdTu31MzjMNgEAAgAIACAAgACAAHgJQAAAAQAEABAAIK4Ck2WvI/t5TQCAAAACAAgAIACAAAACAAgAIACAAABxFTj++6Ub/fz9y4t7o6eHr14EEwAgAIAAAAIACAAgAIAAAAIACAAgAEASV4Hjeq/XN6l7xdgEALYAgAAAAgAIACAAgAAAAgAIACAAQFwFjuunYAIABAAQAEAAAAEABAAQAEAAAAEABACIq8BxvRdMAIAAAAIACAAgAIAAAAIACAAgAIAAAHEVmPGeHr5m9rXsW34GEwAgAIAAAAIACAAgAIAAAAIACAAgAEBcBYbkGN+67IqxCQAQAEAAAAEABAAEwEsAAgAIACAAgAAAcRUYEt+yawIABAAQAEAAAAEABAAQAEAAAAEABACIq8DEN/3G1WUTACAAgAAAAgAIACAAgAAAAgAIACAAQFwFJr6ZGBMAIACAAAACAAgAIACAAAACAAIACAAQV4HjSmlO/m24rvdiAgAEABAAQAAAAQAEAAQAEABAAAABAOIqMMT1XhMAIACAAAACAAgAIACAAAACAAgAIABAXAWObxB2vZelJoDr88WrCJN8dv19GIDH79+alxnO6aP16wwAbAEAAQAEIA4CIasfAP53ABwEQpY7ALQFAFuA44wjwNj11rccJ4DzjP+Jq8Bxzdn1XlsA2wAoN/7fHADbAFhn/N/lKYApAM7x7u8xIDgD2H68MAXAnHf/W7fpJgAwAZgCoNq7/+4TgAjAsddRH/GoAchhHv1tNgHYCsA5R/+MvAp8fb7k8uMaV2vhWFvoPmr0MAnA9ov/s1vxPnP/Acxdd321kQaM/hMCYCsA5xn9d5kARADOs/iTZJe9+9vL6/v//tkqTwdgizfErc/b+uzDCdMAFv+8w/Ze7dADKh72Dd0C3LMVsCXAwh//qL0f7TmlaQCLf9w9m2EXeEwDWPjHu2A39AbfPREQAiru80fdrh1+hffeCAgBVQ74Rl6tn3KH/zMREANWPtUf/bmaqR/i2SIEYsAKj/JmfaBu+qf4toqAKHDW5/YzP017mI/x7hUCyMIf580q/zGI7xTA4i88AZgGsPAFQAiw8AVADLDoBUAMsOgFQAyw6AVAFLDYAQAAAAAAAP7tD8UFzCSbnrZhAAAAAElFTkSuQmCC" alt="toreq — crowned dinosaur icon" width="42" height="42"></span>
+      <span class="brand-name">toreq<span>client</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigation">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#how-to-buy">How to buy</a>
+      <a href="#requirements">Requirements</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" data-discord target="_blank" rel="noopener">
+        <svg><use href="#i-chat"/></svg>Add me: toreqx
+      </a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="pill"><span class="dot"></span>The Isle Evrima · Private cheat</div>
+        <h1>The night is<br><span class="grad">yours.</span></h1>
+        <p class="lead">
+          <strong>toreq client</strong> is a private cheat for The Isle Evrima: clean ESP, Bright Nights,
+          Auto Follow, Skin Changer and handy gameplay tweaks — all packed into a single loader file
+          with a key bound to your hardware.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" data-discord target="_blank" rel="noopener">
+            <svg><use href="#i-chat"/></svg>Add me on Discord: toreqx
+          </a>
+          <a class="btn btn-ghost" href="#features">See features <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="chips" aria-label="Key facts">
+          <span class="chip"><svg><use href="#i-package"/></svg>Single EXE file</span>
+          <span class="chip"><svg><use href="#i-lock"/></svg>HWID key</span>
+          <span class="chip"><svg><use href="#i-bolt"/></svg>BLIK / PayPal</span>
+          <span class="chip"><svg><use href="#i-windows"/></svg>Windows 10 / 11 x64</span>
+        </div>
+      </div>
+
+      <div class="loader-shell" aria-label="Preview of the toreq client loader">
+        <div class="loader">
+          <div class="loader-top">
+            <div class="win-dots"><i></i><i></i><i></i></div>
+            <div class="loader-title">toreq client — loader</div>
+          </div>
+          <div class="loader-body">
+            <div class="loader-banner">
+              <div class="loader-brand">toreq <em>client</em></div>
+              <div class="status-pill"><i></i>License active</div>
+            </div>
+            <p class="field-label">Your device code (HWID)</p>
+            <div class="field"><code>J1TE-••••-••••-DQ2Y</code><span class="mini">Copy</span></div>
+            <p class="field-label">License key</p>
+            <div class="field"><code>TQ1.●●●●●●●●●●●●●●●●●●●●</code><span class="mini">Save key</span></div>
+            <div class="plan-line"><span>Plan: <b>30 days</b> · expires 23.01.2027</span><span>remaining 29 days</span></div>
+            <div class="win-line"><span><i></i>Windows: OK</span><span>HVCI · blocklist · SAC</span></div>
+            <div class="inject"><svg><use href="#i-bolt"/></svg>Inject cheat</div>
+            <div class="loader-foot">Temporary file removed. Press Insert in game.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="wrap" aria-label="At a glance">
+    <div class="stats reveal">
+      <div class="stat"><b>1 file</b><span>loader + injector + cheat in a single EXE</span></div>
+      <div class="stat"><b>3 plans</b><span>7 days · 30 days · Lifetime</span></div>
+      <div class="stat"><b>HWID lock</b><span>ECDSA-signed key, fully offline</span></div>
+      <div class="stat"><b>BLIK / PayPal</b><span>fast activation via Discord</span></div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Features</div>
+        <h2>Everything you need in one place</h2>
+        <p>Well-thought-out ESP, gameplay tweaks and a convenient loader — no unnecessary extras, no clutter.</p>
+      </div>
+      <div class="feat-grid">
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-box"/></svg></div>
+          <h3>ESP Boxes</h3>
+          <p>Clear boxes drawn around dinosaurs and players with configurable filtering. See who is nearby and decide whether to engage or back off before it's too late.</p>
+          <span class="tag">ESP</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-eye"/></svg></div>
+          <h3>Full target info</h3>
+          <p>Player and dinosaur names, distance, gender, Prime status and a skeleton view (GlassBones) — all the key details right next to each target.</p>
+          <span class="tag">ESP</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-activity"/></svg></div>
+          <h3>Status bars</h3>
+          <p>Health, blood and stamina above every target. Know at a glance how much fight your opponent has left and whether the trade is worth it.</p>
+          <span class="tag">ESP</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-moon"/></svg></div>
+          <h3>Bright Nights</h3>
+          <p>Lifts the darkness at night so exploring and fighting after sunset is actually playable. Takes effect immediately when toggled on.</p>
+          <span class="tag">Gameplay</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-list"/></svg></div>
+          <h3>Nest Blacklist</h3>
+          <p>Your own nest blacklist managed from the menu and refreshed with a single click. Handy when you want to mark selected nests and stay in control of them.</p>
+          <span class="tag">Gameplay</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-crosshair"/></svg></div>
+          <h3>Auto Follow</h3>
+          <p>Follows your chosen target or the nearest dinosaur automatically. Set the travel distance, stop distance and decide whether the target is picked manually or automatically.</p>
+          <span class="tag">Gameplay</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-palette"/></svg></div>
+          <h3>Skin Changer &amp; Customizer</h3>
+          <p>Customise your dinosaur's look without limits: body, underbelly, markings, flank and eye colours, plus gender and accents. All from one panel, with favourite presets one click away.</p>
+          <span class="tag">Appearance</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-save"/></svg></div>
+          <h3>Save / Load Preset</h3>
+          <p>Saves your ESP and appearance settings so you can restore them with one click after restarting the game. No more setting everything up from scratch.</p>
+          <span class="tag">Convenience</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-package"/></svg></div>
+          <h3>One loader</h3>
+          <p>Key activation, Windows check, driver and injector are all bundled into a single <code>.exe</code> file. Download it, run as administrator and play — no installers or extra packages.</p>
+          <span class="tag">Loader</span>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg><use href="#i-lock"/></svg></div>
+          <h3>HWID-bound key</h3>
+          <p>Your key is digitally signed (ECDSA P-256), works offline and only on your computer. The loader verifies your hardware and checks Windows compatibility for you.</p>
+          <span class="tag">Security</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING ================= -->
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Pricing</div>
+        <h2>Choose your plan</h2>
+        <p>BLIK or PayPal. Your key is generated as soon as the payment is confirmed — paste it into the loader and you're ready to play.</p>
+      </div>
+      <div class="plans" id="plans"><!-- rendered from CONFIG at the bottom of this file --></div>
+      <p class="pricing-note">Payments: BLIK (PLN) or PayPal (USD). USD prices converted at 1 USD = 4 PLN. Plan time starts when the key is generated.</p>
+    </div>
+  </section>
+
+  <!-- ================= HOW TO BUY ================= -->
+  <section class="section" id="how-to-buy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">How to buy</div>
+        <h2>Four steps to get in game</h2>
+        <p>No shop, no account and no unnecessary formalities. The whole process happens over Discord DM.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">1</div>
+          <h3>Add me on Discord</h3>
+          <p>Add <strong>toreqx</strong> on Discord and send a message. Tell me which plan you want: 7 days, 30 days or Lifetime.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">2</div>
+          <h3>Send HWID + payment</h3>
+          <p>Run the loader as administrator, click <code>COPY HWID</code> and send your device code together with your payment — BLIK (PLN) or PayPal (USD). I'll confirm the exact amount and payment details in DM.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">3</div>
+          <h3>Get your key</h3>
+          <p>Once the payment is confirmed, you receive a personalised <code>TQ1…</code> key bound to your computer.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">4</div>
+          <h3>Paste, save, inject</h3>
+          <p>Paste the key into the loader, click <code>SAVE KEY</code>, launch The Isle through EAC and hit <code>INJECT CHEAT</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REQUIREMENTS ================= -->
+  <section class="section" id="requirements">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Requirements</div>
+        <h2>Before you inject</h2>
+        <p>The loader is built for clean Windows setups, but it does need a little cooperation from your kernel security settings.</p>
+      </div>
+      <div class="split">
+        <div class="panel reveal">
+          <h3><svg><use href="#i-windows"/></svg>System &amp; hardware</h3>
+          <ul class="checklist">
+            <li><svg><use href="#i-check"/></svg><span><b>Windows 10 / 11 x64</b> — Windows 11 22H2/23H2 and Windows 10 21H2+ recommended.</span></li>
+            <li><svg><use href="#i-check"/></svg><span><b>Administrator privileges</b> (UAC) — the loader loads the driver and injector for you.</span></li>
+            <li><svg><use href="#i-check"/></svg><span><b>The Isle Evrima</b> running through EAC, at the main menu or in game.</span></li>
+            <li><svg><use href="#i-check"/></svg><span><b>Nothing else</b> — VC++ runtime, injector and driver are all bundled into the single <code>toreq client.exe</code> file.</span></li>
+          </ul>
+          <div class="callout">
+            <b>Important:</b> no cheat can guarantee 100% undetected status. Using one may violate the game's terms of service and carries a ban risk — you use it at your own risk.
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3><svg><use href="#i-shield"/></svg>Windows compatibility</h3>
+          <ul class="checklist">
+            <li><svg><use href="#i-check"/></svg><span>The loader checks your system and shows <b>WINDOWS: OK / PROBLEM</b>.</span></li>
+            <li><svg><use href="#i-check"/></svg><span>It detects <b>HVCI (Memory Integrity)</b>, <b>Vulnerable Driver Blocklist</b>, <b>Smart App Control</b> and <b>Secure Boot</b>.</span></li>
+            <li class="warn"><svg><use href="#i-shield"/></svg><span>Working reference setup: <b>HVCI OFF</b>, <b>VulnerableDriverBlocklistEnable = 0</b>, <b>SAC OFF</b>, <b>Secure Boot OFF</b>.</span></li>
+            <li><svg><use href="#i-check"/></svg><span>The loader can turn off the blocklist and HVCI with one click (restart required). Smart App Control has to be disabled manually in Windows Security.</span></li>
+            <li class="warn"><svg><use href="#i-shield"/></svg><span>Windows 11 24H2/25H2 with SAC/HVCI enabled by default may require manual system changes.</span></li>
+          </ul>
+          <p class="small">Need help picking the right Windows settings? Add me on Discord (<strong>toreqx</strong>) and I'll gladly help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2>Frequently asked questions</h2>
+        <p>Short and to the point. Everything else — message me on Discord.</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>How does buying work?<span class="plus">＋</span></summary>
+          <div class="ans">Add me on Discord (<strong>toreqx</strong>), send a message and choose your plan. Send your HWID from the loader along with your payment — BLIK (PLN) or PayPal (USD). Once the payment is confirmed, you receive a <code>TQ1…</code> key — paste it into the loader and click <code>SAVE KEY</code>.</div>
+        </details>
+        <details class="reveal">
+          <summary>What payment methods do you accept?<span class="plus">＋</span></summary>
+          <div class="ans">I accept <strong>BLIK</strong> (PLN) and <strong>PayPal</strong> (USD). USD prices are converted at a fixed rate of 1 USD = 4 PLN. I'll confirm the exact amount and payment details in DM.</div>
+        </details>
+        <details class="reveal">
+          <summary>Is the key bound to my computer?<span class="plus">＋</span></summary>
+          <div class="ans">Yes. Every key is digitally signed and bound to a single HWID, so don't share it with friends — on another PC the loader will say the key belongs to a different machine. Replacing the motherboard or reinstalling Windows may change your HWID; in that case we issue a new key.</div>
+        </details>
+        <details class="reveal">
+          <summary>When does my plan start?<span class="plus">＋</span></summary>
+          <div class="ans">When the key is generated (i.e. when your payment is confirmed), not on first launch. The 7-day and 30-day plans expire automatically — the loader will then show <code>LICENSE EXPIRED</code> and you can message us for a new key.</div>
+        </details>
+        <details class="reveal">
+          <summary>Do I need to install anything else?<span class="plus">＋</span></summary>
+          <div class="ans">No. <code>toreq client.exe</code> is a single file: it contains the loader with activation, the encrypted cheat, the injector, the driver and the VC++ runtime. Just run it as administrator. The temporary game file is deleted automatically after injection.</div>
+        </details>
+        <details class="reveal">
+          <summary>The loader says WINDOWS: PROBLEM / the injector won't start. What now?<span class="plus">＋</span></summary>
+          <div class="ans">Click the <code>WINDOWS</code> button in the loader and read the report. The most common blockers are HVCI (Memory Integrity), the Vulnerable Driver Blocklist and Smart App Control. You can disable the blocklist and HVCI from the loader (restart required), and Smart App Control in Windows Security → App &amp; browser control → Smart App Control settings → OFF. If nothing helps, message me on Discord (<strong>toreqx</strong>) and I'll help you diagnose your setup.</div>
+        </details>
+        <details class="reveal">
+          <summary>Is the cheat "undetected"?<span class="plus">＋</span></summary>
+          <div class="ans">We don't promise 100% undetected status — no cheat can. The Isle uses EAC protection and using cheats may violate the game's terms of service. You buy and use it at your own risk.</div>
+        </details>
+        <details class="reveal">
+          <summary>What about game updates?<span class="plus">＋</span></summary>
+          <div class="ans">After a major The Isle update I release a new version of <code>toreq client.exe</code> and let you know on Discord. Your existing keys stay valid — you don't have to buy a new plan.</div>
+        </details>
+        <details class="reveal">
+          <summary>Where can I see current prices and promotions?<span class="plus">＋</span></summary>
+          <div class="ans">Current prices and any promotions are confirmed on Discord. Add me (<strong>toreqx</strong>) and send a message — I usually reply within a few minutes.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <div>
+          <div class="eyebrow">Discord</div>
+          <h2>Ready for your next spawn?</h2>
+          <p>Add me on Discord (<strong>toreqx</strong>), pick a plan and grab your key. Questions, technical support and updates — all in one chat.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" data-discord target="_blank" rel="noopener">
+            <svg><use href="#i-chat"/></svg>Add me on Discord: toreqx
+          </a>
+          <a class="btn btn-ghost" href="#pricing">See plans</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <span class="brand-mark"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFCklEQVR42u3dQW4TMRiG4c8Wl6gqsesRIvUI3fS0bDgCUo7ADqniGGXFlpJ0xp7x/zxrFiXUb357nJAAAAAAAAAAAKtoK/6l3l5e3/3TsofH79+aAFjssEQUmkUPdWPQLHqoG4Nm0UPdGDQLH+qGoFn4UDcE3eKHur/vbdUX4vLj6reMTV2fL8tNA22FxW+xc/YozIpAO+vCt+hZMQajQ9DOtPgteirEYGQE2hkWv4VPtRCMikA78uK38KkcghERaBY+1A1Bt/hhnHt+v/e8M9COsvgtfEwD4yeBftYqQsVp4BQBuOXd3+JHBOZtBdqsxW/hw31bgi23At3ih3NNA1tOAt3ih7oR6A77oO7hYPdZfkjZ7xToRn+ouxXoRn+ouxXoe7/7W/ywbwQ+MwV0+36oex7Qjf5QdyvQjf5QdyvQvbRQV/fuD3WnABMAmAAc/EHFA8Hu0R+k7CPB7t0f6k4BzgDAGYDxHypuA7rxH+puA2wBoLAvxv9M+673vaYmPwN/1+1HXyDajf9QdxtgCwDxFAAQAEAA4gAQUuA+QHcACCl7EGgLALYAgAAAAgDEVWBy87XWLHxlNzsdTu31MzjMNgEAAgAIACAAgACAAHgJQAAAAQAEABAAIK4Ck2WvI/t5TQCAAAACAAgAIACAAAACAAgAIACAAABxFTj++6Ub/fz9y4t7o6eHr14EEwAgAIAAAAIACAAgAIAAAAIACAAgAEASV4Hjeq/XN6l7xdgEALYAgAAAAgAIACAAgAAAAgAIACAAQFwFjuunYAIABAAQAEAAAAEABAAQAEAAAAEABACIq8BxvRdMAIAAAAIACAAgAIAAAAIACAAgAIAAAHEVmPGeHr5m9rXsW34GEwAgAIAAAAIACAAgAIAAAAIACAAgAEBcBYbkGN+67IqxCQAQAEAAAAEABAAEwEsAAgAIACAAgAAAcRUYEt+yawIABAAQAEAAAAEABAAQAEAAAAEABACIq8DEN/3G1WUTACAAgAAAAgAIACAAgAAAAgAIACAAQFwFJr6ZGBMAIACAAAACAAgAIACAAAACAAIACAAQV4HjSmlO/m24rvdiAgAEABAAQAAAAQAEAAQAEABAAAABAOIqMMT1XhMAIACAAAACAAgAIACAAAACAAgAIABAXAWObxB2vZelJoDr88WrCJN8dv19GIDH79+alxnO6aP16wwAbAEAAQAEIA4CIasfAP53ABwEQpY7ALQFAFuA44wjwNj11rccJ4DzjP+Jq8Bxzdn1XlsA2wAoN/7fHADbAFhn/N/lKYApAM7x7u8xIDgD2H68MAXAnHf/W7fpJgAwAZgCoNq7/+4TgAjAsddRH/GoAchhHv1tNgHYCsA5R/+MvAp8fb7k8uMaV2vhWFvoPmr0MAnA9ov/s1vxPnP/Acxdd321kQaM/hMCYCsA5xn9d5kARADOs/iTZJe9+9vL6/v//tkqTwdgizfErc/b+uzDCdMAFv+8w/Ze7dADKh72Dd0C3LMVsCXAwh//qL0f7TmlaQCLf9w9m2EXeEwDWPjHu2A39AbfPREQAiru80fdrh1+hffeCAgBVQ74Rl6tn3KH/zMREANWPtUf/bmaqR/i2SIEYsAKj/JmfaBu+qf4toqAKHDW5/YzP017mI/x7hUCyMIf580q/zGI7xTA4i88AZgGsPAFQAiw8AVADLDoBUAMsOgFQAyw6AVAFLDYAQAAAAAAAP7tD8UFzCSbnrZhAAAAAElFTkSuQmCC" alt="toreq — crowned dinosaur icon" width="34" height="34"></span>
+        <span><b>toreq client</b> © <span id="year">2026</span></span>
+      </div>
+      <div class="foot-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a data-discord target="_blank" rel="noopener">Add me on Discord: toreqx</a>
+      </div>
+    </div>
+    <p class="foot-legal">
+      toreq client is an independent private project and is not affiliated with The Isle, Afterthought LLC or Easy Anti-Cheat.
+      Using cheats in online games may violate the game's terms of service and carries a risk of a ban — you use it at your own risk.
+      All names and trademarks belong to their respective owners.
+    </p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   CONFIG — EDIT YOUR DISCORD INVITE LINK AND PRICES HERE
+   ============================================================ */
+const CONFIG = {
+  // 1) Discord profile link (opens toreqx profile -> Add Friend):
+  discordUrl: "https://discord.com/users/1268265586916593770",
+
+  // 2) USD rate used for price conversion: 1 USD = 4 PLN
+  usdRate: 4,
+
+  // 3) Plans — price = price in PLN, usd = price in USD (converted at 4 PLN/USD).
+  //    "featured: true" highlights the plan. Leave usd empty to hide the USD pill.
+  plans: [
+    {
+      name: "7 days",
+      sub: "A week of play",
+      price: "60 zł",
+      usd: "$15",
+      note: "Key valid for 7 days from generation",
+      featured: false,
+      badge: "",
+      perks: ["Full feature set", "HWID activation", "Discord support"]
+    },
+    {
+      name: "30 days",
+      sub: "A full month",
+      price: "150 zł",
+      usd: "$37.50",
+      note: "Key valid for 30 days from generation",
+      featured: true,
+      badge: "Most popular",
+      perks: ["Full feature set", "HWID activation", "Discord support", "Updates during your plan"]
+    },
+    {
+      name: "Lifetime",
+      sub: "Forever",
+      price: "280 zł",
+      usd: "$70",
+      note: "Key with no expiry date",
+      featured: false,
+      badge: "No limits",
+      perks: ["Full feature set", "HWID activation", "Discord support", "Lifetime updates"]
+    }
+  ],
+
+  ctaLabel: "Add me on Discord: toreqx"
+};
+
+/* ---------- Discord links ---------- */
+document.querySelectorAll("[data-discord]").forEach(function (a) {
+  a.href = CONFIG.discordUrl;
+});
+
+/* ---------- Pricing rendered from CONFIG ---------- */
+(function renderPlans() {
+  const wrap = document.getElementById("plans");
+  if (!wrap) return;
+  const check = '<svg><use href="#i-check"/></svg>';
+  wrap.innerHTML = CONFIG.plans.map(function (p) {
+    const perks = (p.perks || []).map(function (t) {
+      return '<li>' + check + '<span>' + t + '</span></li>';
+    }).join("");
+    const badge = p.badge ? '<div class="plan-badge">' + p.badge + '</div>' : "";
+    return (
+      '<article class="plan reveal' + (p.featured ? " featured" : "") + '">' +
+        badge +
+        '<h3 class="plan-name">' + p.name + '</h3>' +
+        '<p class="plan-sub">' + (p.sub || "") + '</p>' +
+        '<p class="plan-price">' + p.price + (p.usd ? ' <span class="plan-usd">≈ ' + p.usd + '</span>' : '') + '</p>' +
+        '<p class="plan-note">' + (p.note || "") + '</p>' +
+        '<ul>' + perks + '</ul>' +
+        '<a class="btn ' + (p.featured ? "btn-primary" : "btn-ghost") + ' btn-block" data-discord target="_blank" rel="noopener">' +
+          '<svg><use href="#i-chat"/></svg>' + CONFIG.ctaLabel +
+        '</a>' +
+      '</article>'
+    );
+  }).join("");
+  wrap.querySelectorAll("[data-discord]").forEach(function (a) {
+    a.href = CONFIG.discordUrl;
+  });
+})();
+
+/* ---------- Mobile menu ---------- */
+(function nav() {
+  const burger = document.getElementById("burger");
+  const links = document.getElementById("navLinks");
+  if (!burger || !links) return;
+  burger.addEventListener("click", function () {
+    const open = links.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+  links.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      links.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+    });
+  });
+})();
+
+/* ---------- Scroll reveal ---------- */
+(function reveal() {
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) {
+    els.forEach(function (el) { el.classList.add("visible"); });
+    return;
+  }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add("visible");
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+  els.forEach(function (el) { io.observe(el); });
+})();
+
+/* ---------- Footer year ---------- */
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
