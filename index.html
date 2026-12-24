@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>toreq client — private cheat for The Isle Evrima</title>
-<meta name="description" content="toreq client — a private cheat for The Isle Evrima. ESP, Bright Nights, Auto Follow, Skin Changer and HWID key activation in a single file. Purchase via Discord — BLIK or PayPal.">
+<meta name="description" content="toreq client — a private cheat for The Isle Evrima. ESP, Bright Nights, Skin Changer and HWID key activation in a single file. Purchase via Discord — BLIK or PayPal.">
 <meta name="theme-color" content="#0C0D12">
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAFCklEQVR42u3dQW4TMRiG4c8Wl6gqsesRIvUI3fS0bDgCUo7ADqniGGXFlpJ0xp7x/zxrFiXUb357nJAAAAAAAAAAAKtoK/6l3l5e3/3TsofH79+aAFjssEQUmkUPdWPQLHqoG4Nm0UPdGDQLH+qGoFn4UDcE3eKHur/vbdUX4vLj6reMTV2fL8tNA22FxW+xc/YozIpAO+vCt+hZMQajQ9DOtPgteirEYGQE2hkWv4VPtRCMikA78uK38KkcghERaBY+1A1Bt/hhnHt+v/e8M9COsvgtfEwD4yeBftYqQsVp4BQBuOXd3+JHBOZtBdqsxW/hw31bgi23At3ih3NNA1tOAt3ih7oR6A77oO7hYPdZfkjZ7xToRn+ouxXoRn+ouxXoe7/7W/ywbwQ+MwV0+36oex7Qjf5QdyvQjf5QdyvQvbRQV/fuD3WnABMAmAAc/EHFA8Hu0R+k7CPB7t0f6k4BzgDAGYDxHypuA7rxH+puA2wBoLAvxv9M+673vaYmPwN/1+1HXyDajf9QdxtgCwDxFAAQAEAA4gAQUuA+QHcACCl7EGgLALYAgAAAAgDEVWBy87XWLHxlNzsdTu31MzjMNgEAAgAIACAAgACAAHgJQAAAAQAEABAAIK4Ck2WvI/t5TQCAAAACAAgAIACAAAACAAgAIACAAABxFTj++6Ub/fz9y4t7o6eHr14EEwAgAIAAAAIACAAgAIAAAAIACAAgAEASV4Hjeq/XN6l7xdgEALYAgAAAAgAIACAAgAAAAgAIACAAQFwFjuunYAIABAAQAEAAAAEABAAQAEAAAAEABACIq8BxvRdMAIAAAAIACAAgAIAAAAIACAAgAIAAAHEVmPGeHr5m9rXsW34GEwAgAIAAAAIACAAgAIAAAAIACAAgAEBcBYbkGN+67IqxCQAQAEAAAAEABAAEwEsAAgAIACAAgAAAcRUYEt+yawIABAAQAEAAAAEABAAQAEAAAAEABACIq8DEN/3G1WUTACAAgAAAAgAIACAAgAAAAgAIACAAQFwFJr6ZGBMAIACAAAACAAgAIACAAAACAAIACAAQV4HjSmlO/m24rvdiAgAEABAAQAAAAQAEAAQAEABAAAABAOIqMMT1XhMAIACAAAACAAgAIACAAAACAAgAIABAXAWObxB2vZelJoDr88WrCJN8dv19GIDH79+alxnO6aP16wwAbAEAAQAEIA4CIasfAP53ABwEQpY7ALQFAFuA44wjwNj11rccJ4DzjP+Jq8Bxzdn1XlsA2wAoN/7fHADbAFhn/N/lKYApAM7x7u8xIDgD2H68MAXAnHf/W7fpJgAwAZgCoNq7/+4TgAjAsddRH/GoAchhHv1tNgHYCsA5R/+MvAp8fb7k8uMaV2vhWFvoPmr0MAnA9ov/s1vxPnP/Acxdd321kQaM/hMCYCsA5xn9d5kARADOs/iTZJe9+9vL6/v//tkqTwdgizfErc/b+uzDCdMAFv+8w/Ze7dADKh72Dd0C3LMVsCXAwh//qL0f7TmlaQCLf9w9m2EXeEwDWPjHu2A39AbfPREQAiru80fdrh1+hffeCAgBVQ74Rl6tn3KH/zMREANWPtUf/bmaqR/i2SIEYsAKj/JmfaBu+qf4toqAKHDW5/YzP017mI/x7hUCyMIf580q/zGI7xTA4i88AZgGsPAFQAiw8AVADLDoBUAMsOgFQAyw6AVAFLDYAQAAAAAAAP7tD8UFzCSbnrZhAAAAAElFTkSuQmCC">
 <meta property="og:title" content="toreq client — The Isle Evrima">
-<meta property="og:description" content="ESP, Bright Nights, Auto Follow, Skin Changer and much more. One file, HWID key, BLIK / PayPal.">
+<meta property="og:description" content="ESP, Bright Nights, Skin Changer and much more. One file, HWID key, BLIK / PayPal.">
 <meta property="og:type" content="website">
 <style>
   :root{
@@ -163,8 +163,8 @@
   .stat span{font-size:.8rem;color:var(--muted);font-weight:600}
 
   /* ---------- features ---------- */
-  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .feat-grid .card:last-child:nth-child(3n+1){grid-column:2}
+  .feat-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+  .feat-grid .card{width:calc((100% - 32px)/3);flex:0 0 calc((100% - 32px)/3)}
   .card{position:relative;background:linear-gradient(180deg, rgba(27,28,37,.85), rgba(20,21,29,.9));
     border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 22px;
     transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;overflow:hidden}
@@ -180,8 +180,9 @@
   .card .tag{display:inline-block;margin-top:14px;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
 
   /* ---------- pricing ---------- */
-  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
-  .plan{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg, rgba(27,28,37,.85), rgba(19,20,27,.92));
+  .plans{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;align-items:stretch}
+  .plan{position:relative;display:flex;flex-direction:column;width:calc((100% - 32px)/3);flex:0 0 calc((100% - 32px)/3);
+    background:linear-gradient(180deg, rgba(27,28,37,.85), rgba(19,20,27,.92));
     border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px 22px;transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease}
   .plan:hover{transform:translateY(-3px);border-color:#383B4C}
   .plan.featured{border-color:rgba(229,72,77,.55);
@@ -273,8 +274,8 @@
     .hero{padding-top:56px}
     .lead{max-width:640px}
     .loader-shell{max-width:560px}
-    .feat-grid{grid-template-columns:repeat(2,1fr)}
-    .feat-grid .card:last-child:nth-child(3n+1){grid-column:auto}
+    .feat-grid .card{width:calc((100% - 16px)/2);flex:0 0 calc((100% - 16px)/2)}
+    .plan{width:calc((100% - 16px)/2);flex:0 0 calc((100% - 16px)/2)}
     .steps{grid-template-columns:repeat(2,1fr)}
     .stats{grid-template-columns:repeat(2,1fr)}
   }
@@ -288,8 +289,8 @@
     .nav-cta .btn{display:none}
     .nav-cta{margin-left:0}
     .section{padding:62px 0}
-    .feat-grid{grid-template-columns:1fr}
-    .plans{grid-template-columns:1fr}
+    .feat-grid .card{width:100%;flex:0 0 100%}
+    .plan{width:100%;flex:0 0 100%}
     .steps{grid-template-columns:1fr}
     .split{grid-template-columns:1fr}
     .cta-panel{padding:36px 26px}
@@ -398,7 +399,7 @@
         <h1>The night is<br><span class="grad">yours.</span></h1>
         <p class="lead">
           <strong>toreq client</strong> is a private cheat for The Isle Evrima: clean ESP, Bright Nights,
-          Auto Follow, Skin Changer and handy gameplay tweaks — all packed into a single loader file
+          Skin Changer and handy gameplay tweaks — all packed into a single loader file
           with a key bound to your hardware.
         </p>
         <div class="hero-cta">
@@ -481,18 +482,6 @@
           <div class="ico"><svg><use href="#i-moon"/></svg></div>
           <h3>Bright Nights</h3>
           <p>Lifts the darkness at night so exploring and fighting after sunset is actually playable. Takes effect immediately when toggled on.</p>
-          <span class="tag">Gameplay</span>
-        </article>
-        <article class="card reveal">
-          <div class="ico"><svg><use href="#i-list"/></svg></div>
-          <h3>Nest Blacklist</h3>
-          <p>Your own nest blacklist managed from the menu and refreshed with a single click. Handy when you want to mark selected nests and stay in control of them.</p>
-          <span class="tag">Gameplay</span>
-        </article>
-        <article class="card reveal">
-          <div class="ico"><svg><use href="#i-crosshair"/></svg></div>
-          <h3>Auto Follow</h3>
-          <p>Follows your chosen target or the nearest dinosaur automatically. Set the travel distance, stop distance and decide whether the target is picked manually or automatically.</p>
           <span class="tag">Gameplay</span>
         </article>
         <article class="card reveal">
